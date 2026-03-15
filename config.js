@@ -1,119 +1,119 @@
-/**
- * ✨ EDIT THIS FILE to customize the birthday greeting! ✨
- *
- * This is the ONLY file you need to modify.
- * No need to touch HTML, CSS, or any other JavaScript files.
- *
- * AVAILABLE SECTION TYPES:
- *   "greeting"      → Opening greeting with recipient's name
- *   "announcement"  → Birthday announcement text
- *   "chatbox"       → Chat message with typing animation
- *   "ideas"         → Sequential text reveals, one by one
- *   "quote"         → Styled quote card with optional author
- *   "countdown"     → Animated 3-2-1 countdown
- *   "stars"         → Twinkling stars background
- *   "fireworks"     → Colorful firework sparks burst
- *   "balloons"      → Floating balloon animation
- *   "profile"       → Profile photo with birthday wish
- *   "confetti"      → Confetti burst animation
- *   "closing"       → Closing message with replay button
- *
- * HOW TO USE:
- *   REMOVE a section  → Delete its object from the sections array
- *   DUPLICATE          → Copy-paste any section object
- *   REORDER            → Move the section object up/down in the array
- *   EDIT TEXT          → Change the string values
- */
-
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
-  name: "Irene",
-  photo: "./img/irene.jpg",       // Place your photo in the img/ folder
-  music: "./music/hbd.mpeg",      // Place your music in the music/ folder
+  name: "Ni Kadek Vivian Abelina",
+  photo: "./img/vivian.jpg",
+  music: "./music/hbd.mp3",
 
   // ── Theme Colors ──────────────────────────────────────────────
-  // A toggle button lets the viewer switch between dark & light mode.
   colors: {
-    primary: "#f472b6",           // Main accent color (rose pink)
-    accent: "#60a5fa",            // Secondary accent color (sky blue)
+    primary: "#ff6ec7",
+    accent: "#7dd3fc",
+
     dark: {
-      background: "#0f172a",      // Slate 900
-      text: "#f1f5f9",            // Slate 100
+      background: "#0f172a",
+      text: "#f1f5f9",
     },
+
     light: {
-      background: "#fafaf9",      // Stone 50
-      text: "#1e293b",            // Slate 800
+      background: "#fff7fb",
+      text: "#1e293b",
     },
   },
 
-  // ── Default Color Mode ────────────────────────────────────────
-  // Options: "dark" or "light"
   defaultMode: "dark",
 
-  // ── Sections ──────────────────────────────────────────────────
-  // Add, remove, duplicate, or reorder as you wish!
   sections: [
+
     {
       type: "greeting",
-      title: "Hi",
-      subtitle: "I really like your name btw!",
+      title: "Hai Vivian 🎉",
+      subtitle: "Ada sesuatu spesial untuk kamu hari ini...",
     },
+
+    {
+      type: "stars",
+      count: 70,
+    },
+
     {
       type: "countdown",
-      from: 3,                    // Countdown from this number
-      goText: "🎉",              // Text shown after countdown ends
+      from: 5,
+      goText: "🎂",
     },
+
     {
       type: "announcement",
-      text: "It's your birthday!! :D",
+      text: "Hari ini adalah hari yang sangat spesial... karena kamu lahir ke dunia ini! 🥳",
     },
+
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
-      buttonText: "Send",
+        "Happy Birthday Vivian!! Semoga panjang umur, sehat selalu, dan semua yang kamu impikan bisa tercapai ✨",
+      buttonText: "Send 💌",
     },
+
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
-        "Because,",
-        "You are Special <span>:)</span>",
+        "Awalnya aku hanya ingin bilang...",
+        "Selamat ulang tahun.",
+        "Tapi rasanya itu terlalu sederhana.",
+        "Karena kamu bukan orang yang sederhana.",
+        "Kamu adalah teman yang baik.",
+        "Teman yang selalu membawa energi positif.",
+        "Dan aku sangat bersyukur mengenal kamu.",
       ],
-      bigLetters: "SO",
+      bigLetters: "VIVIAN",
     },
+
     {
       type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
+      text:
+        "A beautiful friendship makes life brighter, happier, and more meaningful.",
+      author: "For Vivian ✨",
     },
-    {
-      type: "stars",
-      count: 40,
-    },
+
     {
       type: "balloons",
-      count: 25,
+      count: 40,
     },
+
+    {
+      type: "chatbox",
+      message:
+        "Semoga di umur yang baru ini, semua langkahmu dipenuhi kebahagiaan, kesuksesan, dan cerita indah ✨",
+      buttonText: "Continue",
+    },
+
     {
       type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishTitle: "Happy 21st Birthday Vivian 🎂",
+      wishText:
+        "Semoga kuliahmu lancar sampai wisuda, hidupmu selalu diberkati Tuhan, dan semoga kebahagiaan selalu menyertaimu setiap hari 💙",
     },
+
+    {
+      type: "stars",
+      count: 80,
+    },
+
     {
       type: "fireworks",
-      count: 24,
+      count: 40,
     },
+
     {
       type: "confetti",
-      count: 9,
+      count: 20,
     },
+
     {
       type: "closing",
-      text: "Okay, now come back and tell me if you liked it.",
-      replayText: "Or click, if you want to watch it again.",
+      text:
+        "Terima kasih sudah menjadi teman yang luar biasa Vivian. Semoga kamu selalu bahagia! 🎁",
+      replayText:
+        "Klik di sini kalau mau melihat kejutan ini lagi ✨",
     },
   ],
 };
